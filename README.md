@@ -1,0 +1,102 @@
+# Responsible AI Research Project  
+
+![Version: v1.0](https://img.shields.io/badge/version-v1.0-blue.svg)
+![Status: Published](https://img.shields.io/badge/status-published-brightgreen.svg)
+
+*Accessibility verified: screen-reader friendly, plain-language compliant*
+
+Responsible AI research begins long before code is written—it starts with defining clear questions, ethical boundaries, and transparent processes.  
+This tutorial guides you through planning, documenting, and publishing a small AI-focused research project using Microsoft-first tools. You’ll learn how to design ethically grounded studies, build reproducible workflows, and communicate findings openly.  
+By the end, you’ll have a structured research plan, transparent documentation, and the foundation for publishing an open and responsible AI project.
+
+## What You’ll Learn
+- Define a responsible AI research question with clear goals and boundaries.  
+- Use **Azure AI Studio** to explore models or datasets ethically.  
+- Document version-controlled progress using a **GitHub Template Repository**.  
+- Present methods and findings using **PowerPoint Copilot** for clear, inclusive communication.  
+- Reflect on ethical challenges and reproducibility in `/deliverables/REFLECTION.md`.  
+
+## Tools You’ll Use
+- **Azure AI Studio** – to design and test AI models within responsible constraints.  
+- **PowerPoint Copilot** – to summarize research findings and communicate results accessibly.  
+- **GitHub Template Repository** – to manage documentation, datasets, and reproducible workflows.  
+
+## Prerequisites
+- A Microsoft account with access to **Azure AI Studio** and **Microsoft 365 (PowerPoint Copilot)**.  
+- Basic understanding of research design and AI ethics principles.  
+- A clear topic or area of interest suitable for small-scale experimentation.  
+
+## Hands-On Build
+
+### Step 1 – Define Your Research Question  
+**What:** Open a new document in Word or OneNote and ask Copilot:  
+> “Generate three potential AI research questions related to [your topic] that emphasize ethical impact and practical value.”  
+**Why:** A clear, ethical question ensures your project aligns with responsible AI principles from the start.  
+**Validate:** Each question focuses on measurable outcomes and includes an ethical or societal dimension.
+
+### Step 2 – Draft an Ethics and Consent Plan  
+**What:** Use Copilot to outline potential ethical concerns, including data privacy, bias, and consent.  
+**Why:** Establishing safeguards early promotes trust, transparency, and compliance with institutional guidelines.  
+**Validate:** The plan includes procedures for informed consent, risk mitigation, and fair data use.
+
+### Step 3 – Create a Project Repository on GitHub  
+**What:** Use the **GitHub Template Repository** provided for the course or organization.  
+**Why:** Structured repositories standardize documentation and make projects reproducible.  
+**Validate:** The repo includes folders for `/data`, `/notebooks`, `/outputs`, and `/deliverables`.
+
+### Step 4 – Set Up an Azure AI Studio Workspace  
+**What:** Log into **Azure AI Studio** and create a new workspace for your project.  
+**Why:** Centralizing experiments ensures traceability and ethical control of datasets and models.  
+**Validate:** Workspace includes at least one dataset, experiment log, and saved configuration.
+
+### Step 5 – Conduct a Pilot Experiment  
+**What:** Run a small-scale analysis or model training in **Azure AI Studio** using minimal, ethical data.  
+**Why:** A pilot test helps identify technical or ethical challenges before scaling.  
+**Validate:** The system logs metadata, model parameters, and performance metrics for reproducibility.
+
+### Step 6 – Document Your Workflow  
+**What:** Use GitHub’s version control to commit experimental notes, data files, and code regularly.  
+**Why:** Continuous documentation builds transparency and supports replication by others.  
+**Validate:** Each commit includes clear messages describing changes, rationale, and results.
+
+### Step 7 – Create a Presentation with PowerPoint Copilot  
+**What:** Export visuals or metrics from Azure AI Studio and paste them into PowerPoint.  
+Then, prompt Copilot:  
+> “Summarize this AI research project for an interdisciplinary audience, highlighting responsible AI principles.”  
+**Why:** Presenting findings clearly ensures accessibility across technical and non-technical audiences.  
+**Validate:** Slides use plain language, include data provenance, and emphasize ethical reflection.
+
+### Step 8 – Publish and Share Your Repository  
+**What:** Make your GitHub repository public (if appropriate) or share access with collaborators.  
+**Why:** Open publication promotes accountability, community feedback, and knowledge reuse.  
+**Validate:** The repository includes a README, license, and final reflection.
+
+### Step 9 – Reflect on the Research Process  
+**What:** In `/deliverables/REFLECTION.md`, summarize lessons learned about responsible AI research design.  
+**Why:** Reflection reinforces ethical awareness and continuous improvement.  
+**Validate:** Reflection includes insights on consent, reproducibility, and responsible communication.
+
+## Responsible AI Checklist
+| Principle | Research Question |
+|------------|--------------------|
+| **Bias** | Did you test for and document bias in data or model performance? |
+| **Consent** | Were participants or data sources informed and respected? |
+| **Provenance** | Can others trace your dataset and model origins? |
+| **Accessibility** | Are your outputs and documentation usable for diverse audiences? |
+| **Contextual Risk** | Could your findings be misused or misinterpreted outside their intended scope? |
+
+## Validate & Troubleshoot
+- **Unclear research scope?** Revisit learning goals and narrow the focus to measurable outcomes.  
+- **Azure workspace permissions error?** Confirm sandbox access or request education-tier credentials.  
+- **Missing GitHub commits?** Use the desktop client to sync manually and verify your branch settings.  
+- **PowerPoint Copilot summary too complex?** Ask Copilot to simplify language for a general audience.  
+
+## Deliverable Checklist
+- [x] Defined research question and ethics plan.  
+- [x] Completed pilot analysis in Azure AI Studio.  
+- [x] Version-controlled documentation in GitHub.  
+- [x] Presentation created in PowerPoint Copilot.  
+- [x] Reflection written in `/deliverables/REFLECTION.md`.  
+
+© 2025 Ethan Watrall. Licensed under the MIT License.  
+Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
