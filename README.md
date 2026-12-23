@@ -13,18 +13,20 @@ By the end, you’ll have a structured research plan, transparent documentation,
 
 ## What You’ll Learn
 - Define a responsible AI research question with clear goals and boundaries.  
-- Use **Azure AI Studio** to explore models or datasets ethically.  
+- Use **Microsoft Foundry** to explore models ethically.  
 - Document version-controlled progress using **GitHub**.  
 - Present methods and findings using **PowerPoint Copilot** for clear, inclusive communication.  
 - Reflect on ethical challenges and reproducibility in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).  
 
 ## Tools You’ll Use
-- **Azure AI Studio** – to design and test AI models within responsible constraints.  
+- **Microsoft Foundry** (formerly Azure AI Studio) – to test AI models within responsible constraints.  
 - **PowerPoint Copilot** – to summarize research findings and communicate results accessibly.  
 - **GitHub** – to manage documentation, datasets, and reproducible workflows.  
 
 ## Prerequisites
-- A Microsoft account with access to **Azure AI Studio** and **Microsoft 365 (PowerPoint Copilot)**.  
+- A Microsoft account with access to **Microsoft 365**.  
+- An Azure subscription for **Microsoft Foundry**. Azure bills you for the models you use, so check the price before you start.  
+- **If you don’t see Copilot in Word or PowerPoint:** it depends on your Microsoft 365 license. You can paste your text or table into [Copilot Chat](https://copilot.cloud.microsoft) and use the same prompts.  
 - Basic understanding of research design and AI ethics principles.  
 - A clear topic or area of interest suitable for small-scale experimentation.  
 
@@ -46,15 +48,15 @@ By the end, you’ll have a structured research plan, transparent documentation,
 **Why:** Structured repositories standardize documentation and make projects reproducible.  
 **Validate:** The repo includes folders for `/data`, `/notebooks`, `/outputs`, and `/deliverables`.
 
-### Step 4 – Set Up an Azure AI Studio Workspace  
-**What:** Log into **Azure AI Studio** and create a new workspace for your project.  
-**Why:** Centralizing experiments ensures traceability and ethical control of datasets and models.  
-**Validate:** Workspace includes at least one dataset, experiment log, and saved configuration.
+### Step 4 – Set Up a Microsoft Foundry Project  
+**What:** Sign in at [ai.azure.com](https://ai.azure.com) and create a project. Go to **Build → Catalog → Model Catalog**, choose a chat model, and select **Deploy → Default settings**. The playground opens when the model is ready.  
+**Why:** Keeping your tests in one project makes them easier to track and repeat.  
+**Validate:** The model answers a test question, and you have written down its name and version.
 
 ### Step 5 – Conduct a Pilot Experiment  
-**What:** Run a small-scale analysis or model training in **Azure AI Studio** using minimal, ethical data.  
-**Why:** A pilot test helps identify technical or ethical challenges before scaling.  
-**Validate:** The system logs metadata, model parameters, and performance metrics for reproducibility.
+**What:** Choose 5–10 examples that contain no private data. Run each one through the model with the same prompt. Save the prompt, inputs, outputs, model name, and date in your `/data` and `/outputs` folders.  
+**Why:** A pilot test helps you find technical or ethical problems before you scale up.  
+**Validate:** Someone else could repeat your test from the saved files.
 
 ### Step 6 – Document Your Workflow  
 **What:** Use GitHub’s version control to commit experimental notes, data files, and code regularly.  
@@ -62,7 +64,7 @@ By the end, you’ll have a structured research plan, transparent documentation,
 **Validate:** Each commit includes clear messages describing changes, rationale, and results.
 
 ### Step 7 – Create a Presentation with PowerPoint Copilot  
-**What:** Export visuals or metrics from Azure AI Studio and paste them into PowerPoint.  
+**What:** Paste your pilot results into PowerPoint.  
 Then, prompt Copilot:  
 > “Summarize this AI research project for an interdisciplinary audience, highlighting responsible AI principles.”  
 **Why:** Presenting findings clearly ensures accessibility across technical and non-technical audiences.  
@@ -89,13 +91,13 @@ Then, prompt Copilot:
 
 ## Validate & Troubleshoot
 - **Unclear research scope?** Revisit learning goals and narrow the focus to measurable outcomes.  
-- **Azure workspace permissions error?** Confirm sandbox access or request education-tier credentials.  
+- **Can’t create a Foundry project?** You need an Azure subscription and permission to create resources. Ask your IT team.  
 - **Missing GitHub commits?** Use the desktop client to sync manually and verify your branch settings.  
 - **PowerPoint Copilot summary too complex?** Ask Copilot to simplify language for a general audience.  
 
 ## Deliverable Checklist
 - [ ] Defined research question and ethics plan.  
-- [ ] Completed pilot analysis in Azure AI Studio.  
+- [ ] Completed pilot analysis in Microsoft Foundry.  
 - [ ] Version-controlled documentation in GitHub.  
 - [ ] Presentation created in PowerPoint Copilot.  
 - [ ] Reflection written in `/deliverables/REFLECTION.md`.  
