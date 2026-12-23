@@ -14,7 +14,7 @@ By the end, you’ll have a structured research plan, transparent documentation,
 - Use **Azure AI Studio** to explore models or datasets ethically.  
 - Document version-controlled progress using a **GitHub Template Repository**.  
 - Present methods and findings using **PowerPoint Copilot** for clear, inclusive communication.  
-- Reflect on ethical challenges and reproducibility in `/deliverables/REFLECTION.md`.  
+- Reflect on ethical challenges and reproducibility in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).  
 
 ## Tools You’ll Use
 - **Azure AI Studio** – to design and test AI models within responsible constraints.  
@@ -92,11 +92,11 @@ Then, prompt Copilot:
 - **PowerPoint Copilot summary too complex?** Ask Copilot to simplify language for a general audience.  
 
 ## Deliverable Checklist
-- [x] Defined research question and ethics plan.  
-- [x] Completed pilot analysis in Azure AI Studio.  
-- [x] Version-controlled documentation in GitHub.  
-- [x] Presentation created in PowerPoint Copilot.  
-- [x] Reflection written in `/deliverables/REFLECTION.md`.  
+- [ ] Defined research question and ethics plan.  
+- [ ] Completed pilot analysis in Azure AI Studio.  
+- [ ] Version-controlled documentation in GitHub.  
+- [ ] Presentation created in PowerPoint Copilot.  
+- [ ] Reflection written in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
