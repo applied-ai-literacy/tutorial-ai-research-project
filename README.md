@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Responsible AI research begins long before code is written—it starts with defining clear questions, ethical boundaries, and transparent processes.  
 This tutorial guides you through planning, documenting, and publishing a small AI-focused research project using Microsoft-first tools. You’ll learn how to design ethically grounded studies, build reproducible workflows, and communicate findings openly.  
 By the end, you’ll have a structured research plan, transparent documentation, and the foundation for publishing an open and responsible AI project.
@@ -12,14 +14,14 @@ By the end, you’ll have a structured research plan, transparent documentation,
 ## What You’ll Learn
 - Define a responsible AI research question with clear goals and boundaries.  
 - Use **Azure AI Studio** to explore models or datasets ethically.  
-- Document version-controlled progress using a **GitHub Template Repository**.  
+- Document version-controlled progress using **GitHub**.  
 - Present methods and findings using **PowerPoint Copilot** for clear, inclusive communication.  
 - Reflect on ethical challenges and reproducibility in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).  
 
 ## Tools You’ll Use
 - **Azure AI Studio** – to design and test AI models within responsible constraints.  
 - **PowerPoint Copilot** – to summarize research findings and communicate results accessibly.  
-- **GitHub Template Repository** – to manage documentation, datasets, and reproducible workflows.  
+- **GitHub** – to manage documentation, datasets, and reproducible workflows.  
 
 ## Prerequisites
 - A Microsoft account with access to **Azure AI Studio** and **Microsoft 365 (PowerPoint Copilot)**.  
@@ -40,7 +42,7 @@ By the end, you’ll have a structured research plan, transparent documentation,
 **Validate:** The plan includes procedures for informed consent, risk mitigation, and fair data use.
 
 ### Step 3 – Create a Project Repository on GitHub  
-**What:** Use the **GitHub Template Repository** provided for the course or organization.  
+**What:** Create a new GitHub repository for your project. Add folders for `/data`, `/notebooks`, `/outputs`, and `/deliverables`.  
 **Why:** Structured repositories standardize documentation and make projects reproducible.  
 **Validate:** The repo includes folders for `/data`, `/notebooks`, `/outputs`, and `/deliverables`.
 
@@ -98,5 +100,4 @@ Then, prompt Copilot:
 - [ ] Presentation created in PowerPoint Copilot.  
 - [ ] Reflection written in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
