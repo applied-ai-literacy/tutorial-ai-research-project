@@ -1,0 +1,21 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: Responsible AI Research Project
+description: Plan, test and share a small AI research project. You define a question, write an ethics and
+  consent plan, run a pilot, and publish your documentation in an open repository.
+topics:
+  - ai-practice
+tools:
+  - Microsoft Foundry
+  - PowerPoint
+  - GitHub
+difficulty: Advanced
+duration: About 4 hours
+needs: A Microsoft account with access to Microsoft 365, a GitHub account, and a research topic. An Azure
+  subscription is needed for Microsoft Foundry, and using a model may cost money.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
